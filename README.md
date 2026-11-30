@@ -42,7 +42,6 @@ ground station and a platform I own.
 | **PWNSAT** | A vulnerable-by-design satellite platform, its C3 console, and the attack catalogue that runs against it |
 | **PWNCUBE** | A CubeSat-class target board for hands-on work, used in training and in the virtual audit exercise |
 | **Space IDS** | The sensor that watches the link. Every attack in the catalogue has a rule, tagged with its SPARTA technique |
-| **AE-10 lab** | Three containers on the student's own machine: virtual FlatSat, sensor and console. [`starsec1/AE-10_ESP`](https://github.com/starsec1/AE-10_ESP) |
 
 The rule is the same everywhere: an exploit ships with the control that closes it.
 A catalogue of attacks with no detections is a party trick.
@@ -70,4 +69,4 @@ Aerospace cybersecurity training in Spanish and English at **[starsec.io](https:
 with labs that run on your own machine and stay yours. Every attack it teaches is paired
 with the defensive half.
 
-<sub>All radio-frequency work is simulated, conducted, or passive-receive only.</sub>
+<sub>Happy Hacking :D .</sub>
