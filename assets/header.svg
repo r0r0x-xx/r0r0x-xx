@@ -2,6 +2,11 @@
      role="img" aria-label="Un telecomando viaja de la estacion terrena al satelite y el sensor lo detecta">
   <title>Uplink, attack path, detection</title>
 
+  <!-- Nombre nuevo a proposito (3 dic 2026). Esto era assets/enlace.svg, y el
+       proxy de imagenes de GitHub cachea por URL: editar el archivo dejaba la
+       version vieja servida durante horas. Un nombre nuevo es una URL nueva y
+       no tiene cache que vencer. El viejo se borra en el mismo commit. -->
+
   <defs>
     <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0D1117"/>
@@ -79,11 +84,14 @@
   <text x="262" y="178" fill="#FF9F1C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
         font-size="10.5" letter-spacing="1.2">UPLINK · TC INJECTION</text>
 
-  <!-- linea que cicla. Eran tres frases y el 3 dic 2026 salieron las dos del
-       lema, por decision del fundador. El SVG se publica entero, comentarios
-       incluidos, asi que la frase retirada no se repite aqui. Al quedar una,
-       el ciclo de 14.4s dejaba diez segundos en blanco: baja a 9.6s y se
-       reparte entre las dos versiones de la que queda. -->
+  <!-- Pie. Es el descargo de alcance de CLAUDE.md 2, no un lema, y por eso
+       se queda: el banco es conducido y atenuado y nada radia al espectro
+       compartido. Dos versiones del mismo texto alternando cada 4.8s, que es
+       lo que sirve a los dos README sin duplicar el archivo.
+
+       El lema que ciclaba aqui salio el 3 dic 2026 por decision del fundador.
+       El SVG se publica entero, comentarios incluidos, asi que la frase
+       retirada no se repite ni en un comentario. -->
   <text x="990" y="196" fill="#B8B8B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
         font-size="11.5" letter-spacing="0.6" text-anchor="end">
     <tspan>Simulated ranges. Nothing radiates.</tspan>
