@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/r0r0x-xx/r0r0x-xx/main/assets/enlace.svg" alt="Un telecomando viaja de la estacion terrena a la nave y el sensor lo detecta" width="100%">
+  <img src="https://raw.githubusercontent.com/r0r0x-xx/r0r0x-xx/main/assets/enlace.svg?v=2" alt="Un telecomando viaja de la estacion terrena a la nave y el sensor lo detecta" width="100%">
 </p>
 
 <p align="center">
